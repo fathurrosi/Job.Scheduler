@@ -1,0 +1,102 @@
+﻿{
+   "CodeGenerationMode": 6,
+   "ContextClassName": "SourceDBContext",
+   "ContextNamespace": null,
+   "FilterSchemas": false,
+   "IncludeConnectionString": false,
+   "IrregularWords": null,
+   "MinimumProductVersion": "2.6.1465",
+   "ModelNamespace": null,
+   "OutputContextPath": null,
+   "OutputPath": "Entities",
+   "PluralRules": null,
+   "PreserveCasingWithRegex": true,
+   "ProjectRootNamespace": "Job.Scheduler",
+   "Schemas": null,
+   "SelectedHandlebarsLanguage": 2,
+   "SelectedToBeGenerated": 2,
+   "SingularRules": null,
+   "T4TemplatePath": null,
+   "Tables": [
+      {
+         "Name": "[dbo].[ETDMS_MDDM]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ETDMS_SCHEDULER]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ETDMS_VA_COUNTRY]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ETDMS_VA_DISCIPLINE]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ETDMS_VA_DOCUMENT_TYPE]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ETDMS_VA_ORIGINATOR]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ETDMS_VA_PHASE]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ETDMS_VA_RECIPIENT]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ETDMS_VA_SECTOR]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ETDMS_VA_SITE]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ETDMS_VA_SYSTEM]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ETDMS_VA_TYPE_RESTRICTION]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ETDMS_VA_UNIT]",
+         "ObjectType": 0
+      }
+   ],
+   "UiHint": null,
+   "UncountableWords": null,
+   "UseAsyncStoredProcedureCalls": true,
+   "UseBoolPropertiesWithoutDefaultSql": false,
+   "UseDatabaseNames": false,
+   "UseDatabaseNamesForRoutines": true,
+   "UseDateOnlyTimeOnly": false,
+   "UseDbContextSplitting": false,
+   "UseDecimalDataAnnotationForSprocResult": true,
+   "UseFluentApiOnly": true,
+   "UseHandleBars": false,
+   "UseHierarchyId": false,
+   "UseInflector": true,
+   "UseInternalAccessModifiersForSprocsAndFunctions": false,
+   "UseLegacyPluralizer": false,
+   "UseManyToManyEntity": false,
+   "UseNoDefaultConstructor": false,
+   "UseNoNavigations": false,
+   "UseNoObjectFilter": false,
+   "UseNodaTime": false,
+   "UseNullableReferences": false,
+   "UsePrefixNavigationNaming": false,
+   "UseSchemaFolders": false,
+   "UseSchemaNamespaces": false,
+   "UseSpatial": false,
+   "UseT4": false,
+   "UseT4Split": false,
+   "UseTypedTvpParameters": true
+}
